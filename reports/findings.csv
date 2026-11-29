@@ -1,0 +1,6 @@
+Finding,Evidence,Recommendation
+Model is reliable,"Holdout: predicted 9,960 vs actual 9,928 transactions (+0.3%); per-customer MAE 0.927 vs 1.352 for the naive run-rate (+61.4% total error).",Use BG/NBD forecasts instead of run-rate extrapolation in the 2026 revenue plan; refit quarterly.
+Silent churn is visible,22.2% of customers have P(alive) < 0.3; only 6.3% of them bought in H1-2026 vs 54.1% of customers with P(alive) ≥ 0.7.,"Exclude P(alive) < 0.3 customers from paid re-targeting audiences; run one win-back offer for the 859 formerly frequent buyers (x ≥ 3, P(alive) < 0.3)."
+Value is concentrated,"Top 20% of customers hold 64.6% of the next-12-month CLV (292,904 AZN margin in total).",Give the VIP tier (top 5%) early access + free delivery; protect them before acquiring more.
+Spend shrinkage helps,Gamma-Gamma AOV error 12.8 AZN vs 13.37 AZN using raw historical averages.,Use model-based expected spend (not last basket) when setting voucher values.
+Channels differ in quality,"LTV:CAC — Organic 15.0×, Google Ads 3.1×; Instagram customers have the lowest P(alive) (0.63 vs 0.73 for Referral).","Re-allocate: moving 14,000 AZN from Google Ads to Referral adds ≈ 74,949 AZN cohort LTV (+7.2%) even with 30% higher Referral CAC."
